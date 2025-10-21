@@ -2,6 +2,10 @@
 
 A web-based interface for manually reviewing systematic literature review screening results.
 
+**Live Demo**: [https://hans-djalali.github.io/ADHD-Manual-Screening/](https://hans-djalali.github.io/ADHD-Manual-Screening/)
+
+**⚠️ Required Browser**: Chrome or Edge (latest version) - Uses File System Access API
+
 ## Overview
 
 This interface allows you to review papers from the screening process in a clean, organized layout with all relevant information displayed simultaneously.

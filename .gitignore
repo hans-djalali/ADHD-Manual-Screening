@@ -1,0 +1,12 @@
+# Working files
+manual_screening_*.csv
+
+# macOS
+.DS_Store
+
+# CSV files (don't commit screening data)
+*.csv
+
+# Editor files
+.vscode/
+.idea/
