@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SLR Manual Screening Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>SLR Manual Screening</h1>
+        <div class="file-upload">
+            <button id="loadFileBtn" class="upload-btn">Load CSV File</button>
+            <span id="fileName">No file loaded</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Left Column: Component Analysis -->
+        <aside class="left-panel">
+            <div class="component-card">
+                <h3>Programming</h3>
+                <div class="component-status" id="programmingStatus"></div>
+                <div class="component-explanation" id="programmingExplanation"></div>
+            </div>
+
+            <div class="component-card">
+                <h3>Cognitive Impairment</h3>
+                <div class="component-status" id="cognitiveStatus"></div>
+                <div class="component-explanation" id="cognitiveExplanation"></div>
+            </div>
+
+            <div class="component-card">
+                <h3>Accessibility/Gamification</h3>
+                <div class="component-status" id="accessibilityStatus"></div>
+                <div class="component-explanation" id="accessibilityExplanation"></div>
+            </div>
+        </aside>
+
+        <!-- Middle Column: Paper Details -->
+        <main class="main-panel">
+            <div class="paper-header">
+                <div class="paper-number">
+                    <span id="currentPaper">1</span> / <span id="totalPapers">0</span>
+                </div>
+                <div class="paper-meta">
+                    <span id="paperYear"></span> |
+                    <span id="paperPublisher"></span> |
+                    <span id="paperAuthors"></span>
+                </div>
+            </div>
+
+            <div class="paper-content">
+                <div class="paper-section">
+                    <h3>Title</h3>
+                    <p id="paperTitle"></p>
+                </div>
+
+                <div class="paper-section">
+                    <h3>Tags</h3>
+                    <div id="paperTags" class="tags-container"></div>
+                </div>
+
+                <div class="paper-section">
+                    <h3>Abstract</h3>
+                    <p id="paperAbstract"></p>
+                </div>
+            </div>
+
+            <div class="navigation">
+                <button id="prevBtn" class="nav-btn">← Previous</button>
+                <div class="decision-buttons">
+                    <button class="decision-btn include-btn">Include (Y/I)</button>
+                    <button class="decision-btn unsure-btn">Unsure (U)</button>
+                    <button class="decision-btn exclude-btn">Exclude (N/E)</button>
+                </div>
+                <button id="nextBtn" class="nav-btn">Next →</button>
+            </div>
+        </main>
+
+        <!-- Right Column: Screening Results -->
+        <aside class="right-panel">
+            <div class="screening-info">
+                <div class="info-section">
+                    <h4>Screening Model</h4>
+                    <p id="modelName"></p>
+                </div>
+
+                <div class="info-section">
+                    <h4>Decision</h4>
+                    <p id="decision" class="decision-badge"></p>
+                </div>
+
+                <div class="info-section">
+                    <h4>Confidence</h4>
+                    <div class="confidence-container">
+                        <div class="confidence-meter">
+                            <div id="confidenceBar" class="confidence-bar"></div>
+                        </div>
+                        <div id="confidenceValue" class="confidence-value"></div>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h4>Reasoning</h4>
+                    <p id="reasoning" class="reasoning-text"></p>
+                </div>
+
+                <div class="info-section">
+                    <h4>Reviewer Opinion</h4>
+                    <p id="reviewerOpinion" class="reviewer-opinion"></p>
+                </div>
+
+                <div class="info-section">
+                    <h4>Reviewer Confidence</h4>
+                    <div class="confidence-container">
+                        <div class="confidence-meter">
+                            <div id="reviewerConfidenceBar" class="confidence-bar"></div>
+                        </div>
+                        <div id="reviewerConfidenceValue" class="confidence-value"></div>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h4>Reason for Disagree</h4>
+                    <p id="reasonForDisagree" class="reasoning-text"></p>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
